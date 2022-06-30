@@ -12,7 +12,7 @@ NGinx configuration for https
 ### Tiles Generation and computation
 
 
-#### OpenStreetMap tile generation compatiple with Openmaptiles 
+#### OpenStreetMap tile generation compatible with Openmaptiles 
 
 https://github.com/onthegomap/planetiler
 
@@ -25,3 +25,7 @@ https://github.com/onthegomap/planetiler
 #### Map Style
 
 https://maputnik.github.io/editor
+
+## Alternative real time tile server with automatic updates
+
+[Makina-maps](https://github.com/makina-maps/makina-maps)
