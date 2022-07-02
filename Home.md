@@ -14,7 +14,8 @@ NGinx configuration for https
 
 #### OpenStreetMap tile generation compatible with Openmaptiles 
 
-https://github.com/onthegomap/planetiler
+* PC with 32GB mini for the Planet : [Planetiler](https://github.com/onthegomap/planetiler)
+* For low specs hardware : [sequentially-generate-planet-mbtiles](https://github.com/lambdajack/sequentially-generate-planet-mbtiles)
 
 
 #### Terrain RGB, Contours and Hillshading generation
