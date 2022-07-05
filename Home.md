@@ -1,6 +1,26 @@
-# Server configuration
+# Data
+
+## Planet ready OSM tiles in MBtile format
+
+[https://osm.dbtc.link/mbtiles/](https://osm.dbtc.link/mbtiles/)
+
+Update schedule:
+
+* Planet: weekly (As you can see the planet file has the [LZ4](https://lz4.github.io/lz4/) extension, this is a compression-algorithm which a very good speed/size ratio and reduces the size with about 20-25 GB.)
+* Europe: every 2 days
+* Netherlands: daily
+
+## Elevation data
+
+Planet altitudes in GeoTiff format (30 m resolution)
+[https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm](https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm)
+
+
+# Server configuration for map generation
 
 ## Serving maps
+
+Serves map tiles on the web taken from MBTiles files and style.json file (can be edited with maputnik)
 
 [Mapserver-GL](https://github.com/maptiler/tileserver-gl)
 
