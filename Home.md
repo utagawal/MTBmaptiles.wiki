@@ -13,6 +13,10 @@ Update schedule:
 ## Elevation data
 
 Planet altitudes in GeoTiff format (30 m resolution)
+server : ftp.eorc.jaxa.jp
+folder : /pub/ALOS/ext1/AW3D30/release_v2012_single_format
+
+To get specific areas :
 [https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm](https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm)
 
 
