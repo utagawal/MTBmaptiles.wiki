@@ -19,6 +19,8 @@ folder : /pub/ALOS/ext1/AW3D30/release_v2012_single_format
 To get specific areas :
 [https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm](https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm)
 
+Alternative data from Mapzen can be downloaded from Amazon : https://www.mapzen.com/blog/terrain-tile-service/
+
 
 # Server configuration for map generation
 
