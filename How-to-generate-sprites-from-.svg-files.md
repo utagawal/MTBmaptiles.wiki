@@ -7,7 +7,7 @@ git clone https://github.com/macteo/spritezero-docker.git
 mkdir -p ./data/_svg
 ```
 3. Put your .svg files into `./data/_svg`
-4. Run the next command, with replacing **SPRITES** with the sprite name you give in the style.json (i.e: _utagawavtt_):
+4. Run the next command. Do not forget to replace **SPRITES** with the sprite name you gave in style.json (i.e: _utagawavtt_):
 ```bash
 docker run -it -e THEME=utagawavtt -v ${PWD}/data:/data dolomate/spritezero
 ```
