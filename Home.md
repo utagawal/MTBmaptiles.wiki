@@ -21,6 +21,7 @@ To get specific areas :
 
 Alternative data from Mapzen can be downloaded from Amazon : https://www.mapzen.com/blog/terrain-tile-service/
 
+Or https://github.com/tilezen/joerd
 
 # Server configuration for map generation
 
