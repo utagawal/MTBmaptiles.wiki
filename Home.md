@@ -56,13 +56,17 @@ NGinx configuration for https
 
 https://maputnik.github.io/editor
 
-#### Inspiration
+#### Inspiration maps styles
 
-CyclOSM : https://github.com/cyclosm/cyclosm-basic-gl-style/blob/master/style.json
-Opentopomap : https://github.com/der-stefan/OpenTopoMap/blob/master/vector/opentopomap.json
-Isreali Bike Map : https://github.com/IsraelHikingMap/VectorMap/blob/master/Styles/ilMTB.json
-OSM Liberty : https://github.com/maputnik/osm-liberty
+* CyclOSM : https://github.com/cyclosm/cyclosm-basic-gl-style/blob/master/style.json
+* Opentopomap : https://github.com/der-stefan/OpenTopoMap/blob/master/vector/opentopomap.json
+* Isreali Bike Map : https://github.com/IsraelHikingMap/VectorMap/blob/master/Styles/ilMTB.json
+* OSM Liberty : https://github.com/maputnik/osm-liberty
 
+### Glyphs
+
+* Mapbox Maki icons : https://labs.mapbox.com/maki-icons/
+* OSM icons : https://github.com/gravitystorm/openstreetmap-carto/tree/master/symbols
 
 ## Alternative real time tile server with automatic updates
 
