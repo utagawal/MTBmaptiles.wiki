@@ -50,9 +50,19 @@ NGinx configuration for https
 * https://github.com/nst-guide/terrain/blob/master/README.md
 * https://makina-corpus.com/sig-webmapping/optimisation-tuiles-mnt-rgb-ombrage-dynamique-mapbox-gl-maplibre-gl
 
-#### Map Style
+#### Map Style (Mapbox format)
+
+#### WYSIWYG editor
 
 https://maputnik.github.io/editor
+
+#### Inspiration
+
+CyclOSM : https://github.com/cyclosm/cyclosm-basic-gl-style/blob/master/style.json
+Opentopomap : https://github.com/der-stefan/OpenTopoMap/blob/master/vector/opentopomap.json
+Isreali Bike Map : https://github.com/IsraelHikingMap/VectorMap/blob/master/Styles/ilMTB.json
+OSM Liberty : https://github.com/maputnik/osm-liberty
+
 
 ## Alternative real time tile server with automatic updates
 
