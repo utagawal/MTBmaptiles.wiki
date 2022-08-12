@@ -68,6 +68,8 @@ https://maputnik.github.io/editor
 * Mapbox Maki icons : https://labs.mapbox.com/maki-icons/
 * OSM icons : https://github.com/gravitystorm/openstreetmap-carto/tree/master/symbols
 
+Sprite generation for Glyphs uses : https://github.com/macteo/spritezero-docker
+
 ## Alternative real time tile server with automatic updates
 
 [Makina-maps](https://github.com/makina-maps/makina-maps)
