@@ -7,5 +7,4 @@ git clone https://github.com/macteo/spritezero-docker.git
 ```bash
 docker run -it -e FOLDER=utagawavtt/_svg -e THEME=utagawavtt -v /var/data:/data dolomate/spritezero
 ```
-5. Move all the png and json files inside the tileserver-gl sprites directory
 6. Reload tileserver-gl
