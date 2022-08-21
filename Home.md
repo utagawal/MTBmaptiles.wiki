@@ -62,6 +62,7 @@ https://maputnik.github.io/editor
 * Opentopomap : https://github.com/der-stefan/OpenTopoMap/blob/master/vector/opentopomap.json
 * Isreali Bike Map : https://github.com/IsraelHikingMap/VectorMap/blob/master/Styles/ilMTB.json
 * OSM Liberty : https://github.com/maputnik/osm-liberty
+* Komoot : https://tiles-api.maps.komoot.net/v1/style.json
 
 ### Glyphs
 
