@@ -71,6 +71,8 @@ https://maputnik.github.io/editor
 
 Sprite generation for Glyphs uses : https://github.com/macteo/spritezero-docker
 
+See [this page](https://github.com/utagawal/MTBmaptiles/wiki/How-to-generate-sprites-from-.svg-files).
+
 ## Alternative real time tile server with automatic updates
 
 [Makina-maps](https://github.com/makina-maps/makina-maps)
