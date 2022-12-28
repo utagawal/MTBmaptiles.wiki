@@ -10,3 +10,10 @@ Example for maps.utagawavtt.com :
 ```
 docker run --name graphhopper -d -p 8989:8989 -v /var/data/gh:/data -e JAVA_OPTS="-Xmx16g -Xms16g" israelhikingmap/graphhopper -i /data/france.osm.pbf -c /data/gh-config -o /data/cache -p vtt --host 0.0.0.0
 ```
+## Generate data
+In case of a new pbf file, we can generate the "cached" data in another container.
+
+Example to generate datas of planet : 
+```
+docker run --name graphhopper-temp -d -v /var/data/gh:/data -e JAVA_OPTS="-Xmx16g -Xms16g" israelhikingmap/graphhopper -i /data/planet.osm.pbf -c /data/gh-config -o /data/planet-cache -p vtt --host 0.0.0.0
+```
