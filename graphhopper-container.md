@@ -8,5 +8,5 @@
 Example for maps.utagawavtt.com : 
 
 ```
-docker run -p 8989:8989 -v /var/data/gh:/data -e JAVA_OPTS="-Xmx16g -Xms16g" israelhikingmap/graphhopper -i /data/france.osm.pbf -c /data/gh-config -o /data/cache -p vtt --host 0.0.0.0
+docker run -d -p 8989:8989 -v /var/data/gh:/data -e JAVA_OPTS="-Xmx16g -Xms16g" israelhikingmap/graphhopper -i /data/france.osm.pbf -c /data/gh-config -o /data/cache -p vtt --host 0.0.0.0
 ```
