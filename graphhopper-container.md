@@ -1,10 +1,9 @@
+## Build the doker image
 1. Clone https://github.com/IsraelHikingMap/graphhopper-docker-image-push
 2. Run `bash build.sh`
-3. Create the directory for data download and cache storage :
-mkdir -p /var/data/gh/cache
-3. Run the container with appropriate parameters.
-
-It's important to give some memory to Java.
+## Run the docker image
+1. Create the directory for data download and cache storage : `mkdir -p /var/data/gh/cache`
+2. Run the container with appropriate parameters (it's important to give some memory to Java).
 
 Example for maps.utagawavtt.com : 
 
