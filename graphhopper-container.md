@@ -1,4 +1,4 @@
-## Build the doker image
+## Build the docker image
 1. Clone https://github.com/IsraelHikingMap/graphhopper-docker-image-push
 2. Run `bash build.sh`
 ## Run the docker image
