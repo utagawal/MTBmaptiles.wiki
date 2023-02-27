@@ -29,15 +29,14 @@ Or https://github.com/tilezen/joerd
 
 Serves map tiles on the web taken from MBTiles files and style.json file (can be edited with maputnik)
 
-[Mapserver-GL](https://github.com/maptiler/tileserver-gl)
+[Tileserver-GL](https://github.com/maptiler/tileserver-gl)
 
-NGinx configuration for https
+Web server NGinx is in front and configured in https with caching
 
 
 ## MTB map creation
 
 ### Tiles Generation and computation
-
 
 #### OpenStreetMap tile generation compatible with Openmaptiles 
 
