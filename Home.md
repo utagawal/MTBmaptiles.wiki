@@ -7,8 +7,10 @@
 Update schedule:
 
 * Planet: weekly (As you can see the planet file has the [LZ4](https://lz4.github.io/lz4/) extension, this is a compression-algorithm which a very good speed/size ratio and reduces the size with about 20-25 GB.)
-* Europe: every 2 days
-* Netherlands: daily
+
+This can also be self-generated using this projects :
+* Powerfull Hardware (32GB RAM min) : [Planetiler](https://github.com/onthegomap/planetiler)
+* Less powerfull HW (4GB RAM min) : [lambdajack/sequentially-generate-planet-mbtiles](https://github.com/lambdajack/sequentially-generate-planet-mbtiles)
 
 ## Elevation data
 
