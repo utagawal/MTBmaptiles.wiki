@@ -2,8 +2,8 @@
 
 ## Planet ready OSM tiles in MBtile format
 
-[https://file.smellman.org/](https://file.smellman.org/)
-[https://osm.dbtc.link/mbtiles/](https://osm.dbtc.link/mbtiles/)
+* [https://file.smellman.org/](https://file.smellman.org/)
+* [https://osm.dbtc.link/mbtiles/](https://osm.dbtc.link/mbtiles/)
 
 
 ## Elevation data
