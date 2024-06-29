@@ -2,7 +2,7 @@
 
 ## Planet ready OSM tiles in MBtile format
 
-* [https://file.smellman.org/](https://file.smellman.org/)
+* [https://file.smellman.org/](https://file.smellman.org/) thanks to [smellman](https://github.com/smellman)
 * [https://osm.dbtc.link/mbtiles/](https://osm.dbtc.link/mbtiles/)
 
 
