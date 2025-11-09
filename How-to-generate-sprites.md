@@ -1,4 +1,4 @@
-`bashdocker run --rm -v /var/data/sprites/utagawavtt/_svg:/app/icons -v /var/data/sprites/utagawavtt:/app/output ghcr.io/flother/spreet -r=1 icons output/utagawavtt`
+`docker run --rm -v /var/data/sprites/utagawavtt/_svg:/app/icons -v /var/data/sprites/utagawavtt:/app/output ghcr.io/flother/spreet -r=1 icons output/utagawavtt`
 
 This command:
 
