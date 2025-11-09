@@ -7,6 +7,6 @@ Mounts your output directory /var/data/sprites/utagawavtt to /app/output inside 
 Uses icons as the input path (relative to the container's working directory)
 Uses output/utagawavtt as the output path (relative to the container's working directory)
 
-The sprite files (utagawavtt.json, utagawavtt.png, utagawavtt@2x.json, utagawavtt@2x.png) will be created in /var/data/sprites/utagawavtt/.
+The sprite files (utagawavtt.json, utagawavtt.png) will be created in /var/data/sprites/utagawavtt/.
 
-Change the option -r to -r=2 to create retina sprites (ratio =2) and to have also x3 and x4 generated.
+Change the option -r to -r=2 to create retina sprites (ratio =2) and to have also x3 and x4 generated to create utagawavtt@2x.json, utagawavtt@2x.png etc.
