@@ -8,7 +8,14 @@
 Example for maps.utagawavtt.com : 
 
 ```
-docker run --name graphhopper -d -m 14GB --restart unless-stopped -it -p 8989:8989 -v /var/data/gh:/data -e JAVA_OPTS="-Xmx12g -Xms12g" israelhikingmap/graphhopper -i /data/france.osm.pbf -c /data/gh-config.yml -o /data/cache -p vtt --host 0.0.0.0
+rm -rf /var/data/gh/cache/*
+docker rm -f graphhopper
+docker run --name graphhopper -d -m 14GB --restart unless-stopped \
+  -p 8989:8989 \
+  -v /var/data/gh:/data \
+  -e JAVA_OPTS="-Xmx12g -Xms12g" \
+  israelhikingmap/graphhopper \
+  -i /data/europe.osm.pbf -c /data/gh-config.yml -o /data/cache --host 0.0.0.0
 ```
 ## Generate data
 In case of a new pbf file, we can generate the "cached" data in another container.
