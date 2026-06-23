@@ -23,6 +23,7 @@ In case of a new pbf file, we can generate the "cached" data in another containe
 Example to generate datas of planet : 
 ```
 docker run --name graphhopper-temp -d \
+  -m 14GB \
   -p 8989:8989 \
   -v /var/data/gh:/data \
   -e JAVA_OPTS="-Xmx16g -Xms16g" \
