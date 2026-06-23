@@ -29,6 +29,6 @@ docker run --name graphhopper-temp -d \
   israelhikingmap/graphhopper \
   -i /data/europe.osm.pbf \
   -c /data/gh-config.yml \
-  -o /data/planet-cache \
+  -o /data/cache \
   --host 0.0.0.0
 ```
