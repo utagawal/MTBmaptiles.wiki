@@ -9,13 +9,11 @@ Example for maps.utagawavtt.com :
 
 ```
 rm -rf /var/data/gh/cache/*
+
 docker rm -f graphhopper
-docker run --name graphhopper -d -m 14GB --restart unless-stopped \
-  -p 8989:8989 \
-  -v /var/data/gh:/data \
-  -e JAVA_OPTS="-Xmx12g -Xms12g" \
-  israelhikingmap/graphhopper \
-  -i /data/europe.osm.pbf -c /data/gh-config.yml -o /data/cache --host 0.0.0.0
+
+docker run --name graphhopper -d   -m 16GB  --restart unless-stopped --ulimit nofile=1048576:1048576   -p 8989:8989   -v /var/data/gh:/data   -e JAVA_OPTS="-Xmx14g -Xms8g -XX:+UseParallelGC"   israelhikingmap/graphhopper   -i /data/europe.osm.pbf -c /data/gh-config.yml -o /data/cache
+
 ```
 ## Generate data
 In case of a new pbf file, we can generate the "cached" data in another container.
@@ -23,7 +21,7 @@ In case of a new pbf file, we can generate the "cached" data in another containe
 Example to generate datas of planet : 
 ```
 docker run --name graphhopper-temp -d \
-  -m 14GB \
+  -m 16GB \
   -p 8989:8989 \
   -v /var/data/gh:/data \
   -e JAVA_OPTS="-Xmx16g -Xms16g" \
